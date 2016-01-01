@@ -1,6 +1,7 @@
 #2016.01.13
 ## Please provide a topic or idea
-## Angular2 (?)
+## Angular2 introduction (Sonic)
+* basic building blocks through example
 
 # 2015.12.09
 ## Koa tracer (Draven)
