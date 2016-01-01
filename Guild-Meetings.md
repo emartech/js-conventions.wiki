@@ -1,8 +1,8 @@
 #2016.01.13
-## Please provide a topic or idea
 ## Angular2 introduction 
 * basic building blocks through example (Sonic)
 * migrate to angular2 - differences (Viktor)
+## Git squash (Gergelyke)
 
 # 2015.12.09
 ## Koa tracer (Draven)
