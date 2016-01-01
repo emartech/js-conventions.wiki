@@ -1,10 +1,6 @@
 #2016.01.13
 ## Please provide a topic or idea
-## Differences between Angular1 - Angular2 (?)
-## Angular2 where / how to start? (?)
-## How to migrate to Angular2? (?)
-## Angular2 Is it production ready? (?)
-## External modules for Angular2 (?)
+## Angular2 (?)
 
 # 2015.12.09
 ## Koa tracer (Draven)
