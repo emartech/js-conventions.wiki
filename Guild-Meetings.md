@@ -1,7 +1,9 @@
 #2016.01.13
-## Angular2 introduction 
-* basic building blocks through example (Sonic)
-* prepare to migrate (Viktor)
+## Angular2 introduction (Sonic)
+* basic building blocks through example 
+
+## Migrate to angular 2 (Viktor)
+* preparation
 
 ## Git squash (Gergelyke)
 
