@@ -5,6 +5,8 @@
 ## Migrate to angular 2 (Viktor)
 * preparation
 
+## Const or let (require/import)?
+
 ## Git squash (Gergelyke)
 
 # 2015.12.09
