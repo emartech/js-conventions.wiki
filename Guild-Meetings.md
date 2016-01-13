@@ -1,6 +1,7 @@
 #2016.01.13
 ## Angular2 introduction (Sonic)
 * basic building blocks through example 
+* https://github.com/blacksonic/angular2-es6-todomvc
 
 ## Migrate to angular 2 (Viktor)
 * preparation
