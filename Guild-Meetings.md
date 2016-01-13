@@ -4,7 +4,11 @@
 * https://github.com/blacksonic/angular2-es6-todomvc
 
 ## Migrate to angular 2 (Viktor)
-* preparation
+* http://slides.com/somodiviktor/deck
+* https://plnkr.co/edit/DueHR4oRKSvetaGyJUgU?p=info
+* https://plnkr.co/edit/U7jXDH9vW9s2gynluPHn?p=info
+* https://plnkr.co/edit/6OUSI1oJKjrlwexSXgR4?p=info
+* https://plnkr.co/edit/UyWxQnFZsMvYKj1TWzEV?p=info
 
 ## Const or let (require/import)?
 * let!
