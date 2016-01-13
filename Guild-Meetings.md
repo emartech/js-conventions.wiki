@@ -6,6 +6,7 @@
 * preparation
 
 ## Const or let (require/import)?
+* let!
 
 ## Git squash (Gergelyke)
 
