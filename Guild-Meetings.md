@@ -14,7 +14,7 @@
 * let!
 
 ## Git squash (Gergelyke)
-
+* https://github.com/emartech/js-conventions/wiki/Git-Squash
 
 
 # 2015.12.09
