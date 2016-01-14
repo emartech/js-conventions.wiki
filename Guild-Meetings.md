@@ -15,6 +15,12 @@
 
 ## Git squash (Gergelyke)
 
+![squash_1](https://github.com/emartech/js-conventions/raw/master/images/squash_1.png)
+![squash_2](https://github.com/emartech/js-conventions/raw/master/images/squash_2.png)
+![squash_3](https://github.com/emartech/js-conventions/raw/master/images/squash_3.png)
+![squash_4](https://github.com/emartech/js-conventions/raw/master/images/squash_4.png)
+![squash_5](https://github.com/emartech/js-conventions/raw/master/images/squash_5.png)
+
 # 2015.12.09
 ## Koa tracer (Draven)
 * https://github.com/emartech/koa-tracer
