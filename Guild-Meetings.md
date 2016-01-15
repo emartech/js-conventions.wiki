@@ -2,6 +2,8 @@
 ## Immutables (Viktor)
 ## React/Redux (Robi)
 ## New to JS (CustDev)
+* at all
+* at Emarsys
 
 #2016.01.13
 ## Angular2 introduction (Sonic)
