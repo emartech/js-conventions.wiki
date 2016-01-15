@@ -1,6 +1,7 @@
 #2016.02.03
 ## Immutables (Viktor)
 ## React/Redux (Robi)
+## New to JS (CustDev)
 
 #2016.01.13
 ## Angular2 introduction (Sonic)
