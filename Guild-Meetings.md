@@ -1,3 +1,6 @@
+#2016.02.03
+## React/Redux (Robi)
+
 #2016.01.13
 ## Angular2 introduction (Sonic)
 * basic building blocks through example 
