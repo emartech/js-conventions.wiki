@@ -3,8 +3,8 @@
 * Add `Deployer` team to your project with write access 
 
 ## NPM
-* npm init
-* npm install semantic-release --save-dev
+* `npm init`
+* `npm install semantic-release --save-dev`
 * add semantic-release as script to your package.json
 
 `
