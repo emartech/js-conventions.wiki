@@ -1,6 +1,8 @@
-* Create a Github repository
+## Github
+* Create a repository
 * Add `Deployer` team to your project with write access 
-* Clone
+
+## NPM
 * npm init
 * npm install semantic-release --save-dev
 * add semantic-release as script to your package.json
@@ -23,8 +25,10 @@
 `
 
 * add `emarsys-deployer` as collaborator to the project in npmjs.com
-* create a new project in codeship
-* add a new deployment to your master branch
+
+## Codeship
+* create a new project
+* add a new script deployment to your master branch with the following content
 
 `
 CI=true NPM_TOKEN=EMARSYS_NPM_TOKEN GH_TOKEN=EMARSYS_GITHUB_TOKEN npm run semantic-release
