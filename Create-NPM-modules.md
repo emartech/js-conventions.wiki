@@ -1,4 +1,21 @@
 * Create a Github repository
 * Clone
 * npm init
+* npm install semantic-release --save-dev
+* add semantic-releaase as script to your package.json
 
+`
+"scripts": {
+    "test": ...,
+    "prepublish": "npm test && npm run build",
+    "semantic-release": "semantic-release pre && npm publish && semantic-release post"
+}
+`
+* add release to your package.json
+`
+"release": {
+    "verifyConditions": {
+      "path": "./node_modules/semantic-release/dist/lib/plugin-noop.js"
+    }
+}
+`
