@@ -5,9 +5,9 @@
 ## NPM
 * `npm init`
 * `npm install semantic-release --save-dev`
-* add semantic-release as script to your package.json
+* add semantic-release as `semeantic-release` script to your package.json
 
-`
+```json
 "scripts": {
     "test": ...,
     "prepublish": "npm test && npm run build",
@@ -16,7 +16,7 @@
 `
 * add release to your package.json
 
-`
+```json
 "release": {
     "verifyConditions": {
       "path": "./node_modules/semantic-release/dist/lib/plugin-noop.js"
