@@ -2,7 +2,7 @@
 * Clone
 * npm init
 * npm install semantic-release --save-dev
-* add semantic-releaase as script to your package.json
+* add semantic-release as script to your package.json
 
 `
 "scripts": {
@@ -12,6 +12,7 @@
 }
 `
 * add release to your package.json
+
 `
 "release": {
     "verifyConditions": {
