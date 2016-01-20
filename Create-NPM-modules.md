@@ -1,11 +1,11 @@
 ## Github
 * Create a repository
-* Add `Deployer` team to your project with write access 
+* Add `Deployer` team with write access 
 
 ## NPM
 * `npm init`
 * `npm install semantic-release --save-dev`
-* add semantic-release as `semeantic-release` script to your package.json
+* add semantic-release as `semantic-release` script to your package.json
 
 ```json
 "scripts": {
@@ -24,7 +24,7 @@
 }
 ```
 
-* add `emarsys-deployer` as collaborator to the project in npmjs.com
+* add `emarsys-deployer` as collaborator in npmjs.com
 
 ## Codeship
 * create a new project
