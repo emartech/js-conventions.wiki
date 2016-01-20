@@ -24,9 +24,8 @@
     }
 }
 ```
-
-* add `emarsys-deployer` as collaborator in npmjs.com
 * remove `version` property from your `package.json`
+* add `emarsys-deployer` as collaborator in `npmjs.com`
 
 ## Codeship
 * create a new project
