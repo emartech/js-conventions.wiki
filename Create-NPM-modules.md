@@ -22,4 +22,9 @@
 `
 
 * add `emarsys-deployer` as collaborator to the project in npmjs.com
+* create a new project in codeship
+* add a new deployment to your master branch
 
+`
+CI=true NPM_TOKEN=EMARSYS_NPM_TOKEN GH_TOKEN=EMARSYS_GITHUB_TOKEN npm run semantic-release
+`
