@@ -20,3 +20,6 @@
     }
 }
 `
+
+* add `emarsys-deployer` as collaborator to the project in npmjs.com
+
