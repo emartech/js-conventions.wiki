@@ -13,7 +13,7 @@
     "prepublish": "npm test && npm run build",
     "semantic-release": "semantic-release pre && npm publish && semantic-release post"
 }
-`
+```
 * add release to your package.json
 
 ```json
@@ -22,7 +22,7 @@
       "path": "./node_modules/semantic-release/dist/lib/plugin-noop.js"
     }
 }
-`
+```
 
 * add `emarsys-deployer` as collaborator to the project in npmjs.com
 
