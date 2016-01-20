@@ -1,4 +1,5 @@
 * Create a Github repository
+* Add `Deployer` team to your project with write access 
 * Clone
 * npm init
 * npm install semantic-release --save-dev
