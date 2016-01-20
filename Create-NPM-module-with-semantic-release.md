@@ -4,8 +4,9 @@
 
 ## NPM
 * `npm init`
+* `npm publish`
 * `npm install semantic-release --save-dev`
-* add semantic-release as `semantic-release` script to your package.json
+* add semantic-release as `semantic-release` script to your `package.json`
 
 ```json
 "scripts": {
@@ -14,7 +15,7 @@
     "semantic-release": "semantic-release pre && npm publish && semantic-release post"
 }
 ```
-* add release to your package.json
+* add release to your `package.json`
 
 ```json
 "release": {
@@ -25,6 +26,7 @@
 ```
 
 * add `emarsys-deployer` as collaborator in npmjs.com
+* remove `version` property from your `package.json`
 
 ## Codeship
 * create a new project
