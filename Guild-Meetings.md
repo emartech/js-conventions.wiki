@@ -1,3 +1,7 @@
+#2016.02.10
+## Async tests without `done` (Gabor)
+
+
 #2016.02.03
 ## Immutables (Viktor)
 ## React/Redux (Robi)
