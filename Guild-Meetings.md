@@ -1,14 +1,13 @@
 #2016.02.10
 ## Async tests without `done` (Gabor)
-## Observables
-
-
-#2016.02.03
-## Immutables (Viktor)
-## React/Redux (Robi)
 ## New to JS (CustDev)
 * at all
 * at Emarsys
+
+#2016.02.03
+## Use cases for immutables and observables (Viktor)
+## React/Redux (Robi)
+
 
 #2016.01.13
 ## Angular2 introduction (Sonic)
