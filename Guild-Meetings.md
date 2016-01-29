@@ -3,6 +3,7 @@
 ## New to JS (CustDev)
 * at all
 * at Emarsys
+## Promises, services and tests in Suite
 
 #2016.02.03
 ## Use cases for immutables and observables (Viktor)
