@@ -25,13 +25,13 @@
 }
 ```
 * remove `version` property from your `package.json`
+* add git+ to your repository url in `package.json`
 ```json
 "repository": {
     "type": "git",
     "url": "git+https://github.com/emartech/YOUR_PROJECT.git"
   },
 ```
-* add git+ to your repository url in `package.sjon`
 * add `emarsys-deployer` as collaborator in `npmjs.com`
 
 ## Codeship
