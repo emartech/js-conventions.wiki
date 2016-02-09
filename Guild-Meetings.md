@@ -1,9 +1,11 @@
-#2016.--.--
+#2016.02.--
 ## ES proposals (Balint)
-## Observables
 
-#2016.02.10
+#2016.02.18
+## Observables (Viktor)
 ## Async tests without `done` (Gabor)
+
+#2016.02.11
 ## New to JS (CustDev)
 * at all
 * at Emarsys
