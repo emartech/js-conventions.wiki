@@ -2,7 +2,7 @@
 ## ES proposals (Balint)
 
 #2016.02.18
-## Observables (Viktor)
+## Observables - Reactive Programming (Viktor)
 ## Async tests without `done` (Gabor)
 
 #2016.02.11
