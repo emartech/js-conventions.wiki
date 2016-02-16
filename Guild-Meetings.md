@@ -1,5 +1,9 @@
-#2016.02.--
+#2016.03.--
 ## ES proposals (Balint)
+
+#2016.03.03
+## Redux (Robi)
+## Security in nodeJS (Istvan)
 
 #2016.02.18
 ## Observables - Reactive Programming (Viktor)
