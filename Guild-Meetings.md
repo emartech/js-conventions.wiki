@@ -7,7 +7,7 @@
 
 #2016.02.18
 ## Observables - Reactive Programming (Viktor)
-## Async tests without `done` (Gabor)
+## Async tests without `done` (Gabor) [in PDF](https://s3.amazonaws.com/uploads.hipchat.com/153095/2183033/upc8PyJqNRKgwIt/async-talk.pdf)
 
 #2016.02.11
 ## New to JS (CustDev)
