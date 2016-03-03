@@ -1,7 +1,7 @@
 #2016.03.--
 ## ES proposals (Balint)
 
-#2016.03.03
+#2016.03.10
 ## Redux (Robi)
 ## Security in nodeJS (Istvan)
 
