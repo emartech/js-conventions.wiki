@@ -1,5 +1,8 @@
-#2016.03.--
+#2016.03.29
 ## ES proposals (Balint)
+
+#2016.03.23
+## Smart & Dumb Components (Viktor)
 ## Full Stream Ahead (Sonic, Matyas)
 
 #2016.03.10
