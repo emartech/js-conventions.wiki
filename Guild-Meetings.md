@@ -1,10 +1,10 @@
+#2016.04.05
+## Smart & Dumb Components (Viktor)
+## Full Stream Ahead (Sonic, Matyas)
+
 #2016.03.29
 ## ES proposals (Balint)
 ## JS (Szerencsi Balazs)
-
-#2016.03.23
-## Smart & Dumb Components (Viktor)
-## Full Stream Ahead (Sonic, Matyas)
 
 #2016.03.10
 ## Redux (Robi)
