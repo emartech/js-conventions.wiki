@@ -1,5 +1,6 @@
-#2016.04.20
-## Smart & Dumb Components (Viktor)
+#2016.05.11
+## Change detection (Dani)
+## Error handling in server side (Balla)
 
 #2016.04.13
 ## Async tests without done #part 2 (Gabor)
