@@ -1,3 +1,7 @@
+#2016.06.29
+## Streams (Balla)
+## How we develop at reporting (Sonic)
+
 #2016.05.11
 ## Change detection (Dani)
 ## Error handling in server side (Balla)
